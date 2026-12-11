@@ -731,3 +731,5 @@ body.xmas .call-bar .c2{background:#C41E3A;color:#fff}
 /* v21 odd photo out spans the full row on Our Work */
 .gallery-grid.work-two .gallery-item:last-child:nth-child(odd){grid-column:1/-1;aspect-ratio:16/7}
 @media (max-width:560px){.gallery-grid.work-two .gallery-item:last-child:nth-child(odd){aspect-ratio:4/3}}
+.quote-side .book-est{margin-top:32px;justify-content:center;padding:13px 22px;font-size:0.95rem}
+.quote-side .book-est+.call{margin-top:18px;display:block}
