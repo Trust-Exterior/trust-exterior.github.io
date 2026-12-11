@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://trustexteriorkc.com/sitemap.xml
+Sitemap: https://trustpressurewashing.com/sitemap.xml

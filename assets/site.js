@@ -22,7 +22,7 @@ document.querySelectorAll('form.quote-js').forEach(function (form) {
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     if (/claude|claudeusercontent/.test(location.hostname)) {
-      show('err', 'This is a preview. The form sends for real on trustexteriorkc.com.');
+      show('err', 'This is a preview. The form sends for real on trustpressurewashing.com.');
       return;
     }
     btn.disabled = true;
