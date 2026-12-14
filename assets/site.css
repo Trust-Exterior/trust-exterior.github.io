@@ -139,7 +139,7 @@ form{padding:52px 44px;}
 .field{display:flex;flex-direction:column;gap:8px;}
 .field.full{grid-column:1/-1;}
 label{font-family:'IBM Plex Mono', monospace;font-size:0.72rem;text-transform:uppercase;letter-spacing:0.06em;color:var(--slate);}
-input[type="text"],input[type="email"],input[type="tel"],textarea{border:1px solid #D8DCDD;background:var(--fog);padding:12px 14px;font-family:'Public Sans', sans-serif;font-size:0.95rem;border-radius:var(--radius);color:var(--ink);}
+input[type="text"],input[type="email"],input[type="tel"],textarea,.field select{border:1px solid #D8DCDD;background:var(--fog);padding:12px 14px;font-family:'Public Sans', sans-serif;font-size:0.95rem;border-radius:var(--radius);color:var(--ink);}
 input:focus,textarea:focus{outline:none;border-color:var(--brass);background:var(--white);}
 textarea{resize:vertical;min-height:100px;}
 .checks{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 16px;}
@@ -731,3 +731,5 @@ body.xmas .call-bar .c2{background:#C41E3A;color:#fff}
 /* v21 odd photo out spans the full row on Our Work */
 .gallery-grid.work-two .gallery-item:last-child:nth-child(odd){grid-column:1/-1;aspect-ratio:16/7}
 @media (max-width:560px){.gallery-grid.work-two .gallery-item:last-child:nth-child(odd){aspect-ratio:4/3}}
+.field select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2316232E' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:16px;padding-right:38px}
+@media (max-width:560px){.field select{font-size:16px}}
